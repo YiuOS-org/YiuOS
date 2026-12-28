@@ -37,6 +37,17 @@ are approved in Claude Design first.
 | 6 | Aurora trial on both phones, then its tab and switch | 3, and both phones running YiuOS |
 | 7 | Phone, Messages, Clock, Calculator, Notes, Calendar | 4 |
 | 8 | Camera, Gallery, Files, Music, Browser, Weather, Recorder | 4 |
+| 9 | Put every app into YiuOS, ready to use | 5, 7 and 8 |
+
+Plan 9 means that nobody has to set anything up after the first start:
+
+- Every YiuOS app is part of the system, and the apps it replaces are left out.
+- Phone, Messages, Home, Browser, Camera, Gallery and Music are the default apps
+  (`config_defaultDialer`, `config_defaultSms` and the other role settings).
+- Each app already has the rights it needs, from lists in the system: default permissions
+  and `privapp-permissions`. For Phone these include covering every app when a call
+  comes, recording calls and the power button.
+- Everything can still be changed or taken away in Settings.
 
 "Both phones running YiuOS" means the stage 1 builds have been made on the friend's PC
 ([guide](../../devices/build-pc.md)) and started on the phones. That can happen while
