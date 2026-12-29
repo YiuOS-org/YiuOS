@@ -38,6 +38,7 @@ are approved in Claude Design first.
 | 7 | Phone, Messages, Clock, Calculator, Notes, Calendar | 4 |
 | 8 | Camera, Gallery, Files, Music, Browser, Weather, Recorder | 4 |
 | 9 | Put every app into YiuOS, ready to use | 5, 7 and 8 |
+| 10 | [CGV: our own Chromium beside GeckoView](2026-12-29-cgv.md) | 8, and the friend's PC |
 
 Plan 9 means that nobody has to set anything up after the first start:
 
