@@ -52,7 +52,7 @@ repositories = []
 
 if not depsonly:
     githubreq = urllib.request.Request(
-        'https://raw.githubusercontent.com/YiuOS/mirror/main/default.xml'
+        'https://raw.githubusercontent.com/LineageOS/mirror/main/default.xml'
     )
     try:
         result = ElementTree.fromstring(
@@ -163,7 +163,7 @@ def is_in_manifest(tag, attr, attr_value):
 
     # ... and don't forget the yiuos snippet
     try:
-        lm = ElementTree.parse('.repo/manifests/snippets/yiuos.xml')
+        lm = ElementTree.parse('.repo/manifests/snippets/lineage.xml')
         lm = lm.getroot()
     except Exception:
         lm = ElementTree.Element('manifest')

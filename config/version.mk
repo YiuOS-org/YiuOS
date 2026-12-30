@@ -43,3 +43,9 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.yiuos.display.version=$(YIUOS_DISPLAY_VERSION) \
     ro.yiuos.build.version=$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR) \
     ro.yiuos.releasetype=$(YIUOS_BUILDTYPE)
+
+# LineageOS' Settings reads the version by these names
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.lineage.version=$(YIUOS_VERSION) \
+    ro.lineage.display.version=$(YIUOS_DISPLAY_VERSION) \
+    ro.lineage.build.version=$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR)

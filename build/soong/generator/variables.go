@@ -7,7 +7,7 @@ import (
 )
 
 func yiuosExpandVariables(ctx android.ModuleContext, in string) string {
-	yiuosVars := ctx.Config().VendorConfig("yiuosVarsPlugin")
+	yiuosVars := ctx.Config().VendorConfig("lineageVarsPlugin")
 
 	out, err := android.Expand(in, func(name string) (string, error) {
 		if yiuosVars.IsSet(name) {

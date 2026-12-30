@@ -17,6 +17,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
 PRODUCT_PACKAGES += \
     AvatarPicker \
     Backgrounds \
+    Gallery2 \
     Glimpse \
     LatinIME
 
@@ -47,9 +48,13 @@ PRODUCT_PACKAGES += \
     yiuos_charger_animation_vendor
 endif
 
+# Credential storage
+PRODUCT_PACKAGES += \
+    android.software.credentials.prebuilt.xml
+
 # Legal
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.yiuoslegal.url=https://lineageos.org/legal
+    ro.lineagelegal.url=https://lineageos.org/legal
 
 # Media
 PRODUCT_PRODUCT_PROPERTIES += \

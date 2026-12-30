@@ -11,6 +11,9 @@ first one to need fixes.
 
 With about 500 GB free, build **one phone at a time**.
 
+Start with the XA1: it needs half the space and is the smaller build, so mistakes
+show sooner. Then build the Mi A3.
+
 Building downloads Android's source code, and much of that comes from Google's
 servers. The finished phone software does not use them.
 
@@ -51,19 +54,21 @@ git clone -b claude/os-implementation-orxx3n https://github.com/YiuOS-org/YiuOS.
 ## 3. Check, then build
 
 ```bash
-bash ~/YiuOS/tools/devices/build-rom.sh --check laurel_sprout ~/yiuos-build
-bash ~/YiuOS/tools/devices/build-rom.sh laurel_sprout ~/yiuos-build
+bash ~/YiuOS/tools/devices/build-rom.sh --check hinoki ~/yiuos-build
+bash ~/YiuOS/tools/devices/build-rom.sh hinoki ~/yiuos-build
 ```
 
 The first command only checks the PC. The second downloads the source and builds,
 and takes many hours. If it stops, run the same command again: it continues with
 what it already has. Keep the Ubuntu window open while it runs; closing it or
-pressing Ctrl+C stops the build. For the XA1, use `hinoki` instead of `laurel_sprout`.
+pressing Ctrl+C stops the build. For the Mi A3, use `laurel_sprout` instead of `hinoki`.
 
 The files appear in `~/yiuos-build/output/<codename>/`. To open that folder in
 Windows, run `explorer.exe ~/yiuos-build/output` in Ubuntu.
 
 If the build fails, send the `build.log` file from that folder.
+
+To get newer YiuOS files before another try, run `git -C ~/YiuOS pull`.
 
 ## 4. Free the space again
 
