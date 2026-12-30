@@ -43,6 +43,8 @@ any contact with a Google or tracking service.
 | Clock | "Rings in 7 h 20 min", quick timers, laps, world clock that shows who is asleep, bedtime |
 | Weather | "Take an umbrella. Rain likely at 17:00", hourly rain, five days, several places |
 | Calendar (new) | Month view; type "Lunch with Maria Fri 13:00" to add an event |
+| Contacts (new) | Groups, birthdays and name days, who to call again, contacts that no other app can read, doubles put together, which apps read your contacts |
+| Documents (new) | PDF, Word, Excel, OpenDocument, books and text, read aloud; fill in, sign and mark; move and join pages; words inside all documents, scans too; ID and passport behind a PIN, with a reminder before they run out. Word and Excel are for reading only |
 | Recorder (new) | Marks for important moments, skip silence |
 | Themes | Colour from the wallpaper, icon shape and size, lock screen clock, dark at sunset |
 | Settings | Search, Focus (work, sleep, driving, family), privacy page, stop charging at 80%, Easy mode |

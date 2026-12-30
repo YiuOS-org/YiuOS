@@ -39,7 +39,7 @@ are approved in Claude Design first.
 | 8 | Camera, Gallery, Files, Music, Browser, Weather, Recorder | 4 |
 | 9 | Put every app into YiuOS, ready to use | 5, 7, 8 and 11 |
 | 10 | [CGV: our own Chromium beside GeckoView](2026-12-29-cgv.md) | 8, and the friend's PC |
-| 11 | Contacts and Documents. Designed on 2026-12-30, built once the owner approves the designs | 7 and 8 |
+| 11 | Contacts and Documents. Designed, approved and built on 2026-12-30. Not tried on a real phone yet | 7 and 8 |
 
 Plan 9 means that nobody has to set anything up after the first start:
 
